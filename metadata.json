@@ -1,0 +1,6 @@
+{
+  "name": "TikTok Business Schedule",
+  "description": "TikTok Business Schedule Framework 2026: Sistem operasional konten, analisis konsistensi, integrasi Google Calendar, dan asisten konten AI Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
